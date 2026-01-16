@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ImmoLocation - Services complets de location immobilière. Accompagnement personnalisé, gestion locative, et expertise locale pour trouver votre logement idéal.">
+    <title>Nos Services - ImmoLocation | L'expertise à votre service</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fimmolocati1241back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-warm">
+        <nav class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="homepage.html" class="flex items-center gap-3 group">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-300 group-hover:scale-105">
+                        <rect width="48" height="48" rx="12" fill="#8B7355"/>
+                        <path d="M24 12L14 20V36H20V28H28V36H34V20L24 12Z" fill="white"/>
+                        <circle cx="24" cy="22" r="2" fill="#C17B47"/>
+                    </svg>
+                    <div class="flex flex-col">
+                        <span class="font-headline text-xl font-semibold text-primary">ImmoLocation</span>
+                        <span class="text-xs text-text-secondary">L'expertise à votre service</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors">Accueil</a>
+                    <a href="properties.html" class="text-text-secondary hover:text-primary transition-colors">Nos Propriétés</a>
+                    <a href="services.html" class="text-primary font-medium border-b-2 border-primary pb-1">Nos Services</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-colors">À Propos</a>
+                    <a href="testimonials.html" class="text-text-secondary hover:text-primary transition-colors">Témoignages</a>
+                    <a href="contact.html" class="btn-primary">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-primary" aria-label="Menu mobile">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden lg:hidden pb-4 animate-slide-down">
+                <div class="flex flex-col gap-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors py-2 pl-4">Accueil</a>
+                    <a href="properties.html" class="text-text-secondary hover:text-primary transition-colors py-2 pl-4">Nos Propriétés</a>
+                    <a href="services.html" class="text-primary font-medium py-2 border-l-4 border-primary pl-4">Nos Services</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-colors py-2 pl-4">À Propos</a>
+                    <a href="testimonials.html" class="text-text-secondary hover:text-primary transition-colors py-2 pl-4">Témoignages</a>
+                    <a href="contact.html" class="btn-primary w-full justify-center">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 overflow-hidden bg-gradient-subtle">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="services-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8B7355" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#services-grid)"/>
+            </svg>
+        </div>
+
+        <div class="container-custom relative z-10">
+            <div class="max-w-4xl mx-auto text-center animate-fade-in">
+                <div class="inline-flex items-center gap-2 bg-accent/10 text-accent px-4 py-2 rounded-full mb-6">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <span class="font-medium text-sm">Services certifiés & assurés</span>
+                </div>
+
+                <h1 class="mb-6">Plus qu'une location, un accompagnement</h1>
+                <p class="text-xl text-text-secondary leading-relaxed mb-8">
+                    Des services complets pour vous accompagner à chaque étape de votre recherche de logement. Notre expertise locale et notre approche personnalisée font toute la différence.
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-accent mb-1">500+</p>
+                        <p class="text-sm text-text-secondary">Clients accompagnés</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-accent mb-1">24h</p>
+                        <p class="text-sm text-text-secondary">Temps de réponse</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-accent mb-1">98%</p>
+                        <p class="text-sm text-text-secondary">Satisfaction client</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold text-accent mb-1">15+</p>
+                        <p class="text-sm text-text-secondary">Années d'expertise</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories Navigation -->
+    <section class="section-sm bg-white sticky top-20 z-40 shadow-warm">
+        <div class="container-custom">
+            <div class="flex items-center justify-center gap-4 overflow-x-auto pb-2">
+                <button onclick="scrollToSection('recherche')" class="btn-ghost whitespace-nowrap">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    Recherche de logement
+                </button>
+                <button onclick="scrollToSection('gestion')" class="btn-ghost whitespace-nowrap">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                    </svg>
+                    Gestion locative
+                </button>
+                <button onclick="scrollToSection('accompagnement')" class="btn-ghost whitespace-nowrap">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                    </svg>
+                    Accompagnement
+                </button>
+                <button onclick="scrollToSection('conseil')" class="btn-ghost whitespace-nowrap">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                    </svg>
+                    Conseil juridique
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Services Section -->
+    <section id="recherche" class="section">
+        <div class="container-custom">
+            <!-- Service 1: Property Search -->
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-24">
+                <div class="order-2 lg:order-1 animate-fade-in">
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 py-1 rounded-full mb-4">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <span class="text-sm font-medium">Service le plus demandé</span>
+                    </div>
+                    <h2 class="mb-6">Recherche de logement personnalisée</h2>
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        Notre équipe d'experts vous accompagne dans votre recherche de logement en fonction de vos critères, votre budget et vos besoins spécifiques. Nous vous proposons une sélection de biens qui correspondent parfaitement à vos attentes.
+                    </p>
+
+                    <!-- Features List -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Analyse de vos besoins</h4>
+                                <p class="text-text-secondary">Entretien personnalisé pour comprendre vos critères et priorités</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Sélection sur-mesure</h4>
+                                <p class="text-text-secondary">Présentation de biens correspondant exactement à vos attentes</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Organisation des visites</h4>
+                                <p class="text-text-secondary">Planification et accompagnement lors des visites de propriétés</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Négociation du bail</h4>
+                                <p class="text-text-secondary">Assistance dans la négociation des conditions de location</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pricing & CTA -->
+                    <div class="card bg-secondary-50 border border-border">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <p class="text-sm text-text-secondary mb-1">À partir de</p>
+                                <p class="text-3xl font-bold text-primary">Gratuit</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-sm text-text-secondary">Durée moyenne</p>
+                                <p class="text-lg font-semibold text-primary">1-2 semaines</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="contact.html" class="btn-primary flex-1 justify-center">
+                                Démarrer ma recherche
+                            </a>
+                            <button onclick="downloadGuide('recherche')" class="btn-outline">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2 animate-slide-up">
+                    <div class="relative">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_187872587-1767983990151.png" 
+                             alt="Agent immobilier professionnel consultant un client dans un bureau moderne avec des plans de propriétés" 
+                             class="w-full h-[500px] object-cover rounded-2xl shadow-warm-lg"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-warm-md p-6 max-w-xs">
+                            <div class="flex items-center gap-3 mb-2">
+                                <div class="w-12 h-12 rounded-full bg-success/10 flex items-center justify-center">
+                                    <svg width="24" height="24" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-primary">487</p>
+                                    <p class="text-sm text-text-secondary">Logements trouvés en 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2: Property Management -->
+            <div id="gestion" class="grid lg:grid-cols-2 gap-12 items-center mb-24">
+                <div class="animate-slide-up">
+                    <div class="relative">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1c1faee94-1766513859689.png" 
+                             alt="Gestionnaire immobilier travaillant sur ordinateur avec documents de gestion locative et clés de propriétés" 
+                             class="w-full h-[500px] object-cover rounded-2xl shadow-warm-lg"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div class="absolute -bottom-6 -right-6 bg-white rounded-xl shadow-warm-md p-6 max-w-xs">
+                            <div class="flex items-center gap-3 mb-2">
+                                <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center">
+                                    <svg width="24" height="24" fill="none" stroke="#C17B47" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-primary">150+</p>
+                                    <p class="text-sm text-text-secondary">Biens gérés activement</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-fade-in">
+                    <div class="inline-flex items-center gap-2 bg-accent/10 text-accent px-3 py-1 rounded-full mb-4">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 0l-2 2a1 1 0 101.414 1.414L8 10.414l1.293 1.293a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium">Pour propriétaires investisseurs</span>
+                    </div>
+                    <h2 class="mb-6">Gestion locative complète</h2>
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        Confiez-nous la gestion de votre bien immobilier et profitez d'un service complet sans souci. Nous nous occupons de tout, de la recherche de locataires à la gestion administrative et technique.
+                    </p>
+
+                    <!-- Features List -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Recherche de locataires</h4>
+                                <p class="text-text-secondary">Diffusion d'annonces, sélection et vérification des dossiers</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Gestion administrative</h4>
+                                <p class="text-text-secondary">Rédaction des baux, états des lieux, quittances de loyer</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Suivi des paiements</h4>
+                                <p class="text-text-secondary">Encaissement des loyers et gestion des impayés</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Gestion technique</h4>
+                                <p class="text-text-secondary">Coordination des travaux et entretien du bien</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pricing & CTA -->
+                    <div class="card bg-secondary-50 border border-border">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <p class="text-sm text-text-secondary mb-1">Commission</p>
+                                <p class="text-3xl font-bold text-primary">7-10%</p>
+                                <p class="text-sm text-text-secondary">du loyer mensuel HT</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-sm text-text-secondary">Garantie</p>
+                                <p class="text-lg font-semibold text-primary">Loyers impayés</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="contact.html" class="btn-primary flex-1 justify-center">
+                                Demander un devis
+                            </a>
+                            <button onclick="downloadGuide('gestion')" class="btn-outline">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3: Relocation Support -->
+            <div id="accompagnement" class="grid lg:grid-cols-2 gap-12 items-center mb-24">
+                <div class="order-2 lg:order-1 animate-fade-in">
+                    <div class="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 py-1 rounded-full mb-4">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M12 1.586l-4 4v12.828l4-4V1.586zM3.707 3.293A1 1 0 002 4v10a1 1 0 00.293.707L6 18.414V5.586L3.707 3.293zM17.707 5.293L14 1.586v12.828l2.293 2.293A1 1 0 0018 16V6a1 1 0 00-.293-.707z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium">Support multilingue disponible</span>
+                    </div>
+                    <h2 class="mb-6">Accompagnement expatriés</h2>
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        Vous arrivez de l'étranger ? Notre équipe multilingue vous accompagne dans toutes vos démarches pour faciliter votre installation en France. Un service complet pour une transition en douceur.
+                    </p>
+
+                    <!-- Features List -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Recherche de logement adaptée</h4>
+                                <p class="text-text-secondary">Sélection de biens selon vos critères internationaux</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Aide aux démarches administratives</h4>
+                                <p class="text-text-secondary">Ouverture de compte bancaire, assurances, abonnements</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Découverte du quartier</h4>
+                                <p class="text-text-secondary">Présentation des commerces, écoles et services locaux</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Support continu</h4>
+                                <p class="text-text-secondary">Assistance pendant les premiers mois d'installation</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Languages Supported -->
+                    <div class="card bg-secondary-50 border border-border mb-6">
+                        <p class="text-sm text-text-secondary mb-3">Langues parlées par notre équipe :</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="badge-primary">Français</span>
+                            <span class="badge-primary">English</span>
+                            <span class="badge-primary">Español</span>
+                            <span class="badge-primary">Deutsch</span>
+                            <span class="badge-primary">Italiano</span>
+                            <span class="badge-primary">中文</span>
+                        </div>
+                    </div>
+
+                    <!-- Pricing & CTA -->
+                    <div class="card bg-secondary-50 border border-border">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <p class="text-sm text-text-secondary mb-1">Forfait</p>
+                                <p class="text-3xl font-bold text-primary">Sur mesure</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-sm text-text-secondary">Durée</p>
+                                <p class="text-lg font-semibold text-primary">2-4 semaines</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="contact.html" class="btn-primary flex-1 justify-center">
+                                Planifier une consultation
+                            </a>
+                            <button onclick="downloadGuide('expatries')" class="btn-outline">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2 animate-slide-up">
+                    <div class="relative">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_103806e97-1767951331261.png" 
+                             alt="Famille internationale heureuse recevant les clés de leur nouveau logement avec agent immobilier souriant" 
+                             class="w-full h-[500px] object-cover rounded-2xl shadow-warm-lg"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/7641824/pexels-photo-7641824.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-warm-md p-6 max-w-xs">
+                            <div class="flex items-center gap-3 mb-2">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                                    <svg width="24" height="24" fill="none" stroke="#8B7355" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-primary">45+</p>
+                                    <p class="text-sm text-text-secondary">Nationalités accompagnées</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4: Legal Advice -->
+            <div id="conseil" class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-slide-up">
+                    <div class="relative">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_19727dff4-1766812425941.png" 
+                             alt="Conseiller juridique expliquant un contrat de bail à des clients dans un bureau professionnel avec documents légaux" 
+                             class="w-full h-[500px] object-cover rounded-2xl shadow-warm-lg"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute -bottom-6 -right-6 bg-white rounded-xl shadow-warm-md p-6 max-w-xs">
+                            <div class="flex items-center gap-3 mb-2">
+                                <div class="w-12 h-12 rounded-full bg-warning/10 flex items-center justify-center">
+                                    <svg width="24" height="24" fill="none" stroke="#D4A574" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-primary">100%</p>
+                                    <p class="text-sm text-text-secondary">Conformité légale</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-fade-in">
+                    <div class="inline-flex items-center gap-2 bg-warning/10 text-warning-600 px-3 py-1 rounded-full mb-4">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium">Expertise juridique certifiée</span>
+                    </div>
+                    <h2 class="mb-6">Conseil juridique immobilier</h2>
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        Bénéficiez de l'expertise de nos conseillers juridiques spécialisés en droit immobilier. Nous vous accompagnons dans la compréhension et la sécurisation de vos contrats de location.
+                    </p>
+
+                    <!-- Features List -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Analyse de contrats</h4>
+                                <p class="text-text-secondary">Vérification et explication détaillée des clauses du bail</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Conseils personnalisés</h4>
+                                <p class="text-text-secondary">Réponses à vos questions juridiques spécifiques</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Médiation locative</h4>
+                                <p class="text-text-secondary">Résolution amiable des litiges entre locataires et propriétaires</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-success/10 flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg width="16" height="16" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Veille juridique</h4>
+                                <p class="text-text-secondary">Information sur les évolutions législatives</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pricing & CTA -->
+                    <div class="card bg-secondary-50 border border-border">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <p class="text-sm text-text-secondary mb-1">Consultation</p>
+                                <p class="text-3xl font-bold text-primary">150€</p>
+                                <p class="text-sm text-text-secondary">par heure</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-sm text-text-secondary">Première consultation</p>
+                                <p class="text-lg font-semibold text-success">Gratuite</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="contact.html" class="btn-primary flex-1 justify-center">
+                                Prendre rendez-vous
+                            </a>
+                            <button onclick="downloadGuide('juridique')" class="btn-outline">
+                                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Grid -->
+    <section class="section bg-gradient-subtle">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <h2 class="mb-4">Services complémentaires</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Des solutions additionnelles pour faciliter votre expérience locative
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Additional Service 1 -->
+                <div class="card group hover:shadow-warm-lg transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+                        <svg width="28" height="28" fill="none" stroke="#8B7355" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Visites virtuelles</h3>
+                    <p class="text-text-secondary mb-4 leading-relaxed">
+                        Visitez les propriétés à distance grâce à nos visites virtuelles 360° et vidéos HD professionnelles.
+                    </p>
+                    <a href="contact.html" class="text-accent hover:text-accent-600 font-medium inline-flex items-center gap-2 transition-colors">
+                        En savoir plus
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Additional Service 2 -->
+                <div class="card group hover:shadow-warm-lg transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
+                        <svg width="28" height="28" fill="none" stroke="#C17B47" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Constitution de dossier</h3>
+                    <p class="text-text-secondary mb-4 leading-relaxed">
+                        Aide à la préparation de votre dossier de location pour maximiser vos chances d'acceptation.
+                    </p>
+                    <a href="contact.html" class="text-accent hover:text-accent-600 font-medium inline-flex items-center gap-2 transition-colors">
+                        En savoir plus
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Additional Service 3 -->
+                <div class="card group hover:shadow-warm-lg transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-success/10 flex items-center justify-center mb-4 group-hover:bg-success/20 transition-colors">
+                        <svg width="28" height="28" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">États des lieux</h3>
+                    <p class="text-text-secondary mb-4 leading-relaxed">
+                        Réalisation d'états des lieux d'entrée et de sortie détaillés avec photos et rapports complets.
+                    </p>
+                    <a href="contact.html" class="text-accent hover:text-accent-600 font-medium inline-flex items-center gap-2 transition-colors">
+                        En savoir plus
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Additional Service 4 -->
+                <div class="card group hover:shadow-warm-lg transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-warning/10 flex items-center justify-center mb-4 group-hover:bg-warning/20 transition-colors">
+                        <svg width="28" height="28" fill="none" stroke="#D4A574" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Assurances locatives</h3>
+                    <p class="text-text-secondary mb-4 leading-relaxed">
+                        Conseil et mise en relation avec nos partenaires assureurs pour vos garanties locatives.
+                    </p>
+                    <a href="contact.html" class="text-accent hover:text-accent-600 font-medium inline-flex items-center gap-2 transition-colors">
+                        En savoir plus
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Additional Service 5 -->
+                <div class="card group hover:shadow-warm-lg transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+                        <svg width="28" height="28" fill="none" stroke="#8B7355" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Planification de visites</h3>
+                    <p class="text-text-secondary mb-4 leading-relaxed">
+                        Organisation et coordination de vos visites de propriétés selon votre emploi du temps.
+                    </p>
+                    <a href="contact.html" class="text-accent hover:text-accent-600 font-medium inline-flex items-center gap-2 transition-colors">
+                        En savoir plus
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Additional Service 6 -->
+                <div class="card group hover:shadow-warm-lg transition-all duration-300">
+                    <div class="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
+                        <svg width="28" height="28" fill="none" stroke="#C17B47" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Support déménagement</h3>
+                    <p class="text-text-secondary mb-4 leading-relaxed">
+                        Recommandations de déménageurs professionnels et checklist complète pour votre installation.
+                    </p>
+                    <a href="contact.html" class="text-accent hover:text-accent-600 font-medium inline-flex items-center gap-2 transition-colors">
+                        En savoir plus
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Timeline -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <h2 class="mb-4">Notre processus en 5 étapes</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Un accompagnement structuré pour une expérience sans stress
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <!-- Step 1 -->
+                <div class="flex gap-6 mb-12 animate-fade-in">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-2xl font-bold shadow-warm">
+                            1
+                        </div>
+                    </div>
+                    <div class="flex-1 pt-2">
+                        <h3 class="text-2xl font-semibold text-primary mb-3">Consultation initiale</h3>
+                        <p class="text-text-secondary leading-relaxed mb-4">
+                            Entretien personnalisé pour comprendre vos besoins, votre budget et vos critères de recherche. Nous établissons ensemble votre profil locataire idéal.
+                        </p>
+                        <div class="flex items-center gap-2 text-sm text-text-secondary">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Durée : 30-45 minutes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex gap-6 mb-12 animate-fade-in">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-2xl font-bold shadow-warm">
+                            2
+                        </div>
+                    </div>
+                    <div class="flex-1 pt-2">
+                        <h3 class="text-2xl font-semibold text-primary mb-3">Sélection de propriétés</h3>
+                        <p class="text-text-secondary leading-relaxed mb-4">
+                            Recherche active et présentation d'une sélection de biens correspondant à vos critères. Vous recevez des alertes personnalisées pour les nouvelles opportunités.
+                        </p>
+                        <div class="flex items-center gap-2 text-sm text-text-secondary">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Durée : 3-7 jours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex gap-6 mb-12 animate-fade-in">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-2xl font-bold shadow-warm">
+                            3
+                        </div>
+                    </div>
+                    <div class="flex-1 pt-2">
+                        <h3 class="text-2xl font-semibold text-primary mb-3">Visites accompagnées</h3>
+                        <p class="text-text-secondary leading-relaxed mb-4">
+                            Organisation et accompagnement lors des visites. Nous vous aidons à poser les bonnes questions et à évaluer chaque propriété objectivement.
+                        </p>
+                        <div class="flex items-center gap-2 text-sm text-text-secondary">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Durée : 1-2 semaines</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex gap-6 mb-12 animate-fade-in">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-2xl font-bold shadow-warm">
+                            4
+                        </div>
+                    </div>
+                    <div class="flex-1 pt-2">
+                        <h3 class="text-2xl font-semibold text-primary mb-3">Constitution du dossier</h3>
+                        <p class="text-text-secondary leading-relaxed mb-4">
+                            Aide à la préparation d'un dossier complet et conforme. Vérification de tous les documents nécessaires pour maximiser vos chances d'acceptation.
+                        </p>
+                        <div class="flex items-center gap-2 text-sm text-text-secondary">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Durée : 2-3 jours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="flex gap-6 animate-fade-in">
+                    <div class="flex-shrink-0">
+                        <div class="w-16 h-16 rounded-full bg-accent text-white flex items-center justify-center text-2xl font-bold shadow-warm">
+                            5
+                        </div>
+                    </div>
+                    <div class="flex-1 pt-2">
+                        <h3 class="text-2xl font-semibold text-primary mb-3">Signature et installation</h3>
+                        <p class="text-text-secondary leading-relaxed mb-4">
+                            Accompagnement lors de la signature du bail et de l'état des lieux d'entrée. Nous restons disponibles après votre installation pour toute question.
+                        </p>
+                        <div class="flex items-center gap-2 text-sm text-text-secondary">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Durée : 1 jour</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Trust Signals -->
+    <section class="section bg-gradient-subtle">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <h2 class="mb-4">Certifications & Garanties</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Votre sécurité et votre satisfaction sont nos priorités
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Certification 1 -->
+                <div class="card text-center">
+                    <div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                        <svg width="40" height="40" fill="none" stroke="#8B7355" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-2">Carte Professionnelle</h4>
+                    <p class="text-sm text-text-secondary">N° CPI 7501 2025 000 000 001</p>
+                    <p class="text-xs text-text-secondary mt-2">Délivrée par la CCI de Paris</p>
+                </div>
+
+                <!-- Certification 2 -->
+                <div class="card text-center">
+                    <div class="w-20 h-20 rounded-full bg-success/10 flex items-center justify-center mx-auto mb-4">
+                        <svg width="40" height="40" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-2">Garantie Financière</h4>
+                    <p class="text-sm text-text-secondary">Jusqu'à 120.000€</p>
+                    <p class="text-xs text-text-secondary mt-2">Assurance Galian</p>
+                </div>
+
+                <!-- Certification 3 -->
+                <div class="card text-center">
+                    <div class="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center mx-auto mb-4">
+                        <svg width="40" height="40" fill="none" stroke="#C17B47" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-2">RC Professionnelle</h4>
+                    <p class="text-sm text-text-secondary">2.000.000€</p>
+                    <p class="text-xs text-text-secondary mt-2">MMA Assurances</p>
+                </div>
+
+                <!-- Certification 4 -->
+                <div class="card text-center">
+                    <div class="w-20 h-20 rounded-full bg-warning/10 flex items-center justify-center mx-auto mb-4">
+                        <svg width="40" height="40" fill="none" stroke="#D4A574" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-2">Membre FNAIM</h4>
+                    <p class="text-sm text-text-secondary">Depuis 2010</p>
+                    <p class="text-xs text-text-secondary mt-2">Fédération Nationale</p>
+                </div>
+            </div>
+
+            <!-- Trust Statement -->
+            <div class="card-elevated max-w-3xl mx-auto mt-12 text-center">
+                <div class="flex items-center justify-center gap-3 mb-4">
+                    <svg width="32" height="32" fill="none" stroke="#7A8471" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    <h3 class="text-2xl font-semibold text-primary">Votre sécurité, notre engagement</h3>
+                </div>
+                <p class="text-text-secondary leading-relaxed">
+                    Toutes nos transactions sont sécurisées et conformes à la réglementation française. Nous respectons strictement le RGPD et garantissons la confidentialité de vos données personnelles.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <h2 class="mb-4">Ils ont utilisé nos services</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Découvrez les témoignages de nos clients satisfaits
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="card">
+                    <div class="flex gap-1 mb-4">
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary leading-relaxed mb-4">
+                        "Le service de recherche personnalisée m'a fait gagner un temps précieux. En une semaine, j'avais trouvé l'appartement parfait !"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18cb4d2c4-1768580586497.png" 
+                             alt="Portrait de Sophie Martin, cliente satisfaite ayant utilisé le service de recherche personnalisée" 
+                             class="w-12 h-12 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div>
+                            <p class="font-semibold text-primary">Sophie Martin</p>
+                            <p class="text-sm text-text-secondary">Recherche de logement</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="card">
+                    <div class="flex gap-1 mb-4">
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary leading-relaxed mb-4">
+                        "La gestion locative est impeccable. Je n'ai plus à me soucier de rien, tout est géré professionnellement."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12b96fde1-1763296237023.png" 
+                             alt="Portrait de Marc Dubois, propriétaire satisfait utilisant le service de gestion locative" 
+                             class="w-12 h-12 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div>
+                            <p class="font-semibold text-primary">Marc Dubois</p>
+                            <p class="text-sm text-text-secondary">Gestion locative</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="card">
+                    <div class="flex gap-1 mb-4">
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary leading-relaxed mb-4">
+                        "L'accompagnement expatrié a été essentiel. L'équipe parle anglais et m'a aidé avec toutes les démarches administratives."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_14a5ca983-1763300171126.png" 
+                             alt="Portrait de James Wilson, expatrié satisfait ayant bénéficié de l'accompagnement personnalisé" 
+                             class="w-12 h-12 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div>
+                            <p class="font-semibold text-primary">James Wilson</p>
+                            <p class="text-sm text-text-secondary">Accompagnement expatrié</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="testimonials.html" class="btn-outline">
+                    Voir tous les témoignages
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-primary text-white relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute inset-0 opacity-10">
+            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="cta-pattern" width="60" height="60" patternUnits="userSpaceOnUse">
+                        <circle cx="30" cy="30" r="2" fill="white"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#cta-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="container-custom relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-white mb-6">Prêt à commencer votre recherche ?</h2>
+                <p class="text-xl text-white/90 mb-8 leading-relaxed">
+                    Contactez-nous dès aujourd'hui pour une consultation gratuite et découvrez comment nos services peuvent vous aider à trouver le logement parfait.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <a href="contact.html" class="btn bg-white text-primary hover:bg-secondary-50">
+                        Planifier une consultation gratuite
+                    </a>
+                    <a href="properties.html" class="btn bg-transparent text-white border-2 border-white hover:bg-white/10">
+                        Voir nos propriétés
+                    </a>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="grid md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-white/20">
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-3">
+                            <svg width="24" height="24" fill="none" stroke="white" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                        </div>
+                        <p class="text-white/80 mb-1">Téléphone</p>
+                        <a href="tel:+33142857890" class="text-white font-medium hover:text-white/80 transition-colors">+33 1 42 85 78 90</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-3">
+                            <svg width="24" height="24" fill="none" stroke="white" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <p class="text-white/80 mb-1">Email</p>
+                        <a href="mailto:contact@immolocation.fr" class="text-white font-medium hover:text-white/80 transition-colors">contact@immolocation.fr</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-3">
+                            <svg width="24" height="24" fill="none" stroke="white" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <p class="text-white/80 mb-1">Horaires</p>
+                        <p class="text-white font-medium">Lun-Ven : 9h-19h</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white">
+        <div class="container-custom py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="#8B7355"/>
+                            <path d="M24 12L14 20V36H20V28H28V36H34V20L24 12Z" fill="white"/>
+                            <circle cx="24" cy="22" r="2" fill="#C17B47"/>
+                        </svg>
+                        <div>
+                            <span class="font-headline text-xl font-semibold">ImmoLocation</span>
+                            <p class="text-sm text-white/70">L'expertise à votre service</p>
+                        </div>
+                    </div>
+                    <p class="text-white/70 mb-6 leading-relaxed">
+                        Votre partenaire de confiance pour trouver le logement parfait. Expertise locale et accompagnement personnalisé depuis 2010.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors" aria-label="Facebook">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors" aria-label="Instagram">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors" aria-label="LinkedIn">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Navigation</h3>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html" class="text-white/70 hover:text-white transition-colors">Accueil</a></li>
+                        <li><a href="properties.html" class="text-white/70 hover:text-white transition-colors">Nos Propriétés</a></li>
+                        <li><a href="services.html" class="text-white/70 hover:text-white transition-colors">Nos Services</a></li>
+                        <li><a href="about.html" class="text-white/70 hover:text-white transition-colors">À Propos</a></li>
+                        <li><a href="testimonials.html" class="text-white/70 hover:text-white transition-colors">Témoignages</a></li>
+                        <li><a href="contact.html" class="text-white/70 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Nos Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-white/70 hover:text-white transition-colors">Recherche de logement</a></li>
+                        <li><a href="services.html" class="text-white/70 hover:text-white transition-colors">Gestion locative</a></li>
+                        <li><a href="services.html" class="text-white/70 hover:text-white transition-colors">Accompagnement expatriés</a></li>
+                        <li><a href="services.html" class="text-white/70 hover:text-white transition-colors">Conseils juridiques</a></li>
+                        <li><a href="services.html" class="text-white/70 hover:text-white transition-colors">Visites virtuelles</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Contact</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span class="text-white/70">123 Avenue des Champs-Élysées<br>75008 Paris, France</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <a href="tel:+33142857890" class="text-white/70 hover:text-white transition-colors">+33 1 42 85 78 90</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <a href="mailto:contact@immolocation.fr" class="text-white/70 hover:text-white transition-colors">contact@immolocation.fr</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-white/10">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-white/70 text-sm">© 2026 ImmoLocation. Tous droits réservés.</p>
+                    <div class="flex gap-6 text-sm">
+                        <a href="javascript:void(0)" class="text-white/70 hover:text-white transition-colors">Mentions légales</a>
+                        <a href="javascript:void(0)" class="text-white/70 hover:text-white transition-colors">Politique de confidentialité</a>
+                        <a href="javascript:void(0)" class="text-white/70 hover:text-white transition-colors">CGU</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll to Section
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                const headerOffset = 120;
+                const elementPosition = section.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Download Guide Function
+        function downloadGuide(serviceType) {
+            // Simulate guide download
+            alert(`Téléchargement du guide "${serviceType}" en cours...\n\nVous recevrez également ce guide par email à l'adresse que vous nous avez communiquée.`);
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-fade-in, .animate-slide-up').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
